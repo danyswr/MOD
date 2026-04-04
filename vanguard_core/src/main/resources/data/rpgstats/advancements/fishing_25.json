@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "Swimming with the fishes"
+        },
+        "description": {
+            "text": "Gain level 25 in fishing"
+        },
+        "icon": {
+            "item": "minecraft:salmon"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:fishing",
+                "level": 25
+            }
+        }
+    },
+    "parent": "rpgstats:fishing_10"
+}

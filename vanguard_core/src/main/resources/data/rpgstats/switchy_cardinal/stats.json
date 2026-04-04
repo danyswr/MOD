@@ -1,0 +1,5 @@
+{
+  "default": false,
+  "editable": "OPERATOR",
+  "components": ["rpgstats:stats", "rpgstats:internal"]
+}

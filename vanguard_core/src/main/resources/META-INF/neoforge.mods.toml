@@ -1,0 +1,8 @@
+
+modLoader = 'javafml'
+loaderVersion = '[1,)'
+license = 'All-Rights-Reserved'
+showAsResourcePack = false
+mods = [
+	{ modId = 'rpgstructures_mages_guild', version = '1.0.4', displayName = "Mages Guild (RPG Structures)", description = 'RPG Structures Mage Guild Structure', logoFile = 'mages_guild_logo.png', authors = 'D1scoball' },
+]

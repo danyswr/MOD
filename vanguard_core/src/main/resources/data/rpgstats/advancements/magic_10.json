@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "Wizardry!"
+        },
+        "description": {
+            "text": "Reach level 10 magic"
+        },
+        "icon": {
+            "item": "minecraft:splash_potion"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:magic",
+                "level": 10
+            }
+        }
+    },
+    "parent": "rpgstats:root"
+}

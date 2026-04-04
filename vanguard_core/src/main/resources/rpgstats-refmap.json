@@ -1,0 +1,180 @@
+{
+  "mappings": {
+    "io/github/silverandro/rpgstats/mixin/ApplyDamageMixin": {
+      "Lnet/minecraft/entity/player/PlayerEntity;modifyAppliedDamage(Lnet/minecraft/entity/damage/DamageSource;F)F": "Lnet/minecraft/class_1657;method_6036(Lnet/minecraft/class_1282;F)F",
+      "applyDamage": "Lnet/minecraft/class_1657;method_6074(Lnet/minecraft/class_1282;F)V"
+    },
+    "io/github/silverandro/rpgstats/mixin/BlockBreakSpeedMixin": {
+      "getBlockBreakingSpeed": "Lnet/minecraft/class_1657;method_7351(Lnet/minecraft/class_2680;)F"
+    },
+    "io/github/silverandro/rpgstats/mixin/BonemealGrowMixin": {
+      "setSneaking": "Lnet/minecraft/class_1297;method_5660(Z)V"
+    },
+    "io/github/silverandro/rpgstats/mixin/BonemealMixin": {
+      "useOnFertilizable": "Lnet/minecraft/class_1752;method_7720(Lnet/minecraft/class_1799;Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;)Z",
+      "useOnGround": "Lnet/minecraft/class_1752;method_7719(Lnet/minecraft/class_1799;Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;Lnet/minecraft/class_2350;)Z"
+    },
+    "io/github/silverandro/rpgstats/mixin/BowAccuracyMixin": {
+      "getProjectileSpread": "Lnet/minecraft/class_1890;method_60118(Lnet/minecraft/class_3218;Lnet/minecraft/class_1799;Lnet/minecraft/class_1297;F)F"
+    },
+    "io/github/silverandro/rpgstats/mixin/BowArrowMixin": {
+      "getProjectileType": "Lnet/minecraft/class_1657;method_18808(Lnet/minecraft/class_1799;)Lnet/minecraft/class_1799;"
+    },
+    "io/github/silverandro/rpgstats/mixin/EnchantmentMixins": {
+      "Lnet/minecraft/enchantment/effect/EnchantmentEffectEntry;test(Lnet/minecraft/loot/context/LootContext;)Z": "Lnet/minecraft/class_9698;method_60006(Lnet/minecraft/class_47;)Z",
+      "applyEffects": "Lnet/minecraft/class_1887;method_60032(Ljava/util/List;Lnet/minecraft/class_47;Ljava/util/function/Consumer;)V",
+      "modifyItemDamage": "Lnet/minecraft/class_1887;method_60020(Lnet/minecraft/class_3218;ILnet/minecraft/class_1799;Lorg/apache/commons/lang3/mutable/MutableFloat;)V"
+    },
+    "io/github/silverandro/rpgstats/mixin/FishingBobberMixin": {
+      "Lnet/minecraft/entity/ItemEntity;<init>(Lnet/minecraft/world/World;DDDLnet/minecraft/item/ItemStack;)V": "Lnet/minecraft/class_1542;<init>(Lnet/minecraft/class_1937;DDDLnet/minecraft/class_1799;)V",
+      "use": "Lnet/minecraft/class_1536;method_6957(Lnet/minecraft/class_1799;)I"
+    },
+    "io/github/silverandro/rpgstats/mixin/ItemEatMixin": {
+      "Lnet/minecraft/entity/LivingEntity;applyFoodEffects(Lnet/minecraft/component/type/FoodComponent;)V": "Lnet/minecraft/class_1309;method_18865(Lnet/minecraft/class_4174;)V",
+      "eatFood": "Lnet/minecraft/class_1309;method_18866(Lnet/minecraft/class_1937;Lnet/minecraft/class_1799;Lnet/minecraft/class_4174;)Lnet/minecraft/class_1799;"
+    },
+    "io/github/silverandro/rpgstats/mixin/ItemStackHolderMixin": {
+      "copy": "Lnet/minecraft/class_1799;method_7972()Lnet/minecraft/class_1799;",
+      "inventoryTick": "Lnet/minecraft/class_1799;method_7917(Lnet/minecraft/class_1937;Lnet/minecraft/class_1297;IZ)V"
+    },
+    "io/github/silverandro/rpgstats/mixin/KillMixin": {
+      "onDeath": "Lnet/minecraft/class_1309;method_6078(Lnet/minecraft/class_1282;)V"
+    },
+    "io/github/silverandro/rpgstats/mixin/OnEnchantMixin": {
+      "Lnet/minecraft/entity/player/PlayerEntity;incrementStat(Lnet/minecraft/util/Identifier;)V": "Lnet/minecraft/class_1657;method_7281(Lnet/minecraft/class_2960;)V",
+      "method_17410(Lnet/minecraft/item/ItemStack;ILnet/minecraft/entity/player/PlayerEntity;ILnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;)V": "Lnet/minecraft/class_1718;method_17410(Lnet/minecraft/class_1799;ILnet/minecraft/class_1657;ILnet/minecraft/class_1799;Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;)V"
+    },
+    "io/github/silverandro/rpgstats/mixin/PoisonImmuneMixin": {
+      "applyUpdateEffect": "Lnet/minecraft/class_8635;method_5572(Lnet/minecraft/class_1309;I)Z",
+      "net.minecraft.entity.effect.PoisonStatusEffect": "net/minecraft/class_8635"
+    },
+    "io/github/silverandro/rpgstats/mixin/PotionDrinkMixin": {
+      "Lnet/minecraft/entity/LivingEntity;addStatusEffect(Lnet/minecraft/entity/effect/StatusEffectInstance;)Z": "Lnet/minecraft/class_1309;method_6092(Lnet/minecraft/class_1293;)Z",
+      "finishUsing": "Lnet/minecraft/class_1812;method_7861(Lnet/minecraft/class_1799;Lnet/minecraft/class_1937;Lnet/minecraft/class_1309;)Lnet/minecraft/class_1799;",
+      "getMaxUseTime": "Lnet/minecraft/class_1812;method_7881(Lnet/minecraft/class_1799;Lnet/minecraft/class_1309;)I",
+      "method_57389(Lnet/minecraft/entity/player/PlayerEntity;Lnet/minecraft/entity/LivingEntity;Lnet/minecraft/entity/effect/StatusEffectInstance;)V": "Lnet/minecraft/class_1812;method_57389(Lnet/minecraft/class_1657;Lnet/minecraft/class_1309;Lnet/minecraft/class_1293;)V"
+    },
+    "io/github/silverandro/rpgstats/mixin/PotionSplashMixin": {
+      "applyLingeringPotion": "Lnet/minecraft/class_1686;method_7497(Lnet/minecraft/class_1844;)V",
+      "applySplashPotion": "Lnet/minecraft/class_1686;method_7498(Ljava/lang/Iterable;Lnet/minecraft/class_1297;)V"
+    },
+    "io/github/silverandro/rpgstats/mixin/ShearSheepMixin": {
+      "Lnet/minecraft/item/ItemStack;damage(ILnet/minecraft/entity/LivingEntity;Lnet/minecraft/entity/EquipmentSlot;)V": "Lnet/minecraft/class_1799;method_7970(ILnet/minecraft/class_1309;Lnet/minecraft/class_1304;)V",
+      "interactMob": "Lnet/minecraft/class_1472;method_5992(Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;"
+    },
+    "io/github/silverandro/rpgstats/mixin/ShieldMixin": {
+      "damageShield": "Lnet/minecraft/class_1657;method_6056(F)V"
+    },
+    "io/github/silverandro/rpgstats/mixin/SweetBerryHarvestMixin": {
+      "Lnet/minecraft/block/SweetBerryBushBlock;dropStack(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/item/ItemStack;)V": "Lnet/minecraft/class_3830;method_9577(Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;Lnet/minecraft/class_1799;)V",
+      "onUse": "Lnet/minecraft/class_3830;method_55766(Lnet/minecraft/class_2680;Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;Lnet/minecraft/class_1657;Lnet/minecraft/class_3965;)Lnet/minecraft/class_1269;"
+    },
+    "io/github/silverandro/rpgstats/mixin/TakeDamageMixin": {
+      "damage": "Lnet/minecraft/class_3222;method_5643(Lnet/minecraft/class_1282;F)Z"
+    },
+    "io/github/silverandro/rpgstats/mixin/TotemUseMixin": {
+      "Lnet/minecraft/server/network/ServerPlayerEntity;incrementStat(Lnet/minecraft/stat/Stat;)V": "Lnet/minecraft/class_3222;method_7259(Lnet/minecraft/class_3445;)V",
+      "tryUseTotem(Lnet/minecraft/entity/damage/DamageSource;)Z": "Lnet/minecraft/class_1309;method_6095(Lnet/minecraft/class_1282;)Z"
+    },
+    "io/github/silverandro/rpgstats/mixin/WitherImmuneMixin": {
+      "applyUpdateEffect": "Lnet/minecraft/class_8638;method_5572(Lnet/minecraft/class_1309;I)Z",
+      "net.minecraft.entity.effect.WitherStatusEffect": "net/minecraft/class_8638"
+    },
+    "io/github/silverandro/rpgstats/mixin/compat/harvestwithease_disabled/GrantFarmingOnEasyFarmCompat": {
+      "Lcrystalspider/harvestwithease_disabled/handlers/UseBlockHandler;grantExp(Lnet/minecraft/entity/player/PlayerEntity;)V": "Lcrystalspider/harvestwithease_disabled/handlers/UseBlockHandler;grantExp(Lnet/minecraft/class_1657;)V"
+    },
+    "io/github/silverandro/rpgstats/mixin/compat/switchy/UpgradeSwitchyData": {
+      "readNbt": "Lnet/minecraft/class_1297;method_5651(Lnet/minecraft/class_2487;)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "io/github/silverandro/rpgstats/mixin/ApplyDamageMixin": {
+        "Lnet/minecraft/entity/player/PlayerEntity;modifyAppliedDamage(Lnet/minecraft/entity/damage/DamageSource;F)F": "Lnet/minecraft/class_1657;method_6036(Lnet/minecraft/class_1282;F)F",
+        "applyDamage": "Lnet/minecraft/class_1657;method_6074(Lnet/minecraft/class_1282;F)V"
+      },
+      "io/github/silverandro/rpgstats/mixin/BlockBreakSpeedMixin": {
+        "getBlockBreakingSpeed": "Lnet/minecraft/class_1657;method_7351(Lnet/minecraft/class_2680;)F"
+      },
+      "io/github/silverandro/rpgstats/mixin/BonemealGrowMixin": {
+        "setSneaking": "Lnet/minecraft/class_1297;method_5660(Z)V"
+      },
+      "io/github/silverandro/rpgstats/mixin/BonemealMixin": {
+        "useOnFertilizable": "Lnet/minecraft/class_1752;method_7720(Lnet/minecraft/class_1799;Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;)Z",
+        "useOnGround": "Lnet/minecraft/class_1752;method_7719(Lnet/minecraft/class_1799;Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;Lnet/minecraft/class_2350;)Z"
+      },
+      "io/github/silverandro/rpgstats/mixin/BowAccuracyMixin": {
+        "getProjectileSpread": "Lnet/minecraft/class_1890;method_60118(Lnet/minecraft/class_3218;Lnet/minecraft/class_1799;Lnet/minecraft/class_1297;F)F"
+      },
+      "io/github/silverandro/rpgstats/mixin/BowArrowMixin": {
+        "getProjectileType": "Lnet/minecraft/class_1657;method_18808(Lnet/minecraft/class_1799;)Lnet/minecraft/class_1799;"
+      },
+      "io/github/silverandro/rpgstats/mixin/EnchantmentMixins": {
+        "Lnet/minecraft/enchantment/effect/EnchantmentEffectEntry;test(Lnet/minecraft/loot/context/LootContext;)Z": "Lnet/minecraft/class_9698;method_60006(Lnet/minecraft/class_47;)Z",
+        "applyEffects": "Lnet/minecraft/class_1887;method_60032(Ljava/util/List;Lnet/minecraft/class_47;Ljava/util/function/Consumer;)V",
+        "modifyItemDamage": "Lnet/minecraft/class_1887;method_60020(Lnet/minecraft/class_3218;ILnet/minecraft/class_1799;Lorg/apache/commons/lang3/mutable/MutableFloat;)V"
+      },
+      "io/github/silverandro/rpgstats/mixin/FishingBobberMixin": {
+        "Lnet/minecraft/entity/ItemEntity;<init>(Lnet/minecraft/world/World;DDDLnet/minecraft/item/ItemStack;)V": "Lnet/minecraft/class_1542;<init>(Lnet/minecraft/class_1937;DDDLnet/minecraft/class_1799;)V",
+        "use": "Lnet/minecraft/class_1536;method_6957(Lnet/minecraft/class_1799;)I"
+      },
+      "io/github/silverandro/rpgstats/mixin/ItemEatMixin": {
+        "Lnet/minecraft/entity/LivingEntity;applyFoodEffects(Lnet/minecraft/component/type/FoodComponent;)V": "Lnet/minecraft/class_1309;method_18865(Lnet/minecraft/class_4174;)V",
+        "eatFood": "Lnet/minecraft/class_1309;method_18866(Lnet/minecraft/class_1937;Lnet/minecraft/class_1799;Lnet/minecraft/class_4174;)Lnet/minecraft/class_1799;"
+      },
+      "io/github/silverandro/rpgstats/mixin/ItemStackHolderMixin": {
+        "copy": "Lnet/minecraft/class_1799;method_7972()Lnet/minecraft/class_1799;",
+        "inventoryTick": "Lnet/minecraft/class_1799;method_7917(Lnet/minecraft/class_1937;Lnet/minecraft/class_1297;IZ)V"
+      },
+      "io/github/silverandro/rpgstats/mixin/KillMixin": {
+        "onDeath": "Lnet/minecraft/class_1309;method_6078(Lnet/minecraft/class_1282;)V"
+      },
+      "io/github/silverandro/rpgstats/mixin/OnEnchantMixin": {
+        "Lnet/minecraft/entity/player/PlayerEntity;incrementStat(Lnet/minecraft/util/Identifier;)V": "Lnet/minecraft/class_1657;method_7281(Lnet/minecraft/class_2960;)V",
+        "method_17410(Lnet/minecraft/item/ItemStack;ILnet/minecraft/entity/player/PlayerEntity;ILnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;)V": "Lnet/minecraft/class_1718;method_17410(Lnet/minecraft/class_1799;ILnet/minecraft/class_1657;ILnet/minecraft/class_1799;Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;)V"
+      },
+      "io/github/silverandro/rpgstats/mixin/PoisonImmuneMixin": {
+        "applyUpdateEffect": "Lnet/minecraft/class_8635;method_5572(Lnet/minecraft/class_1309;I)Z",
+        "net.minecraft.entity.effect.PoisonStatusEffect": "net/minecraft/class_8635"
+      },
+      "io/github/silverandro/rpgstats/mixin/PotionDrinkMixin": {
+        "Lnet/minecraft/entity/LivingEntity;addStatusEffect(Lnet/minecraft/entity/effect/StatusEffectInstance;)Z": "Lnet/minecraft/class_1309;method_6092(Lnet/minecraft/class_1293;)Z",
+        "finishUsing": "Lnet/minecraft/class_1812;method_7861(Lnet/minecraft/class_1799;Lnet/minecraft/class_1937;Lnet/minecraft/class_1309;)Lnet/minecraft/class_1799;",
+        "getMaxUseTime": "Lnet/minecraft/class_1812;method_7881(Lnet/minecraft/class_1799;Lnet/minecraft/class_1309;)I",
+        "method_57389(Lnet/minecraft/entity/player/PlayerEntity;Lnet/minecraft/entity/LivingEntity;Lnet/minecraft/entity/effect/StatusEffectInstance;)V": "Lnet/minecraft/class_1812;method_57389(Lnet/minecraft/class_1657;Lnet/minecraft/class_1309;Lnet/minecraft/class_1293;)V"
+      },
+      "io/github/silverandro/rpgstats/mixin/PotionSplashMixin": {
+        "applyLingeringPotion": "Lnet/minecraft/class_1686;method_7497(Lnet/minecraft/class_1844;)V",
+        "applySplashPotion": "Lnet/minecraft/class_1686;method_7498(Ljava/lang/Iterable;Lnet/minecraft/class_1297;)V"
+      },
+      "io/github/silverandro/rpgstats/mixin/ShearSheepMixin": {
+        "Lnet/minecraft/item/ItemStack;damage(ILnet/minecraft/entity/LivingEntity;Lnet/minecraft/entity/EquipmentSlot;)V": "Lnet/minecraft/class_1799;method_7970(ILnet/minecraft/class_1309;Lnet/minecraft/class_1304;)V",
+        "interactMob": "Lnet/minecraft/class_1472;method_5992(Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;"
+      },
+      "io/github/silverandro/rpgstats/mixin/ShieldMixin": {
+        "damageShield": "Lnet/minecraft/class_1657;method_6056(F)V"
+      },
+      "io/github/silverandro/rpgstats/mixin/SweetBerryHarvestMixin": {
+        "Lnet/minecraft/block/SweetBerryBushBlock;dropStack(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/item/ItemStack;)V": "Lnet/minecraft/class_3830;method_9577(Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;Lnet/minecraft/class_1799;)V",
+        "onUse": "Lnet/minecraft/class_3830;method_55766(Lnet/minecraft/class_2680;Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;Lnet/minecraft/class_1657;Lnet/minecraft/class_3965;)Lnet/minecraft/class_1269;"
+      },
+      "io/github/silverandro/rpgstats/mixin/TakeDamageMixin": {
+        "damage": "Lnet/minecraft/class_3222;method_5643(Lnet/minecraft/class_1282;F)Z"
+      },
+      "io/github/silverandro/rpgstats/mixin/TotemUseMixin": {
+        "Lnet/minecraft/server/network/ServerPlayerEntity;incrementStat(Lnet/minecraft/stat/Stat;)V": "Lnet/minecraft/class_3222;method_7259(Lnet/minecraft/class_3445;)V",
+        "tryUseTotem(Lnet/minecraft/entity/damage/DamageSource;)Z": "Lnet/minecraft/class_1309;method_6095(Lnet/minecraft/class_1282;)Z"
+      },
+      "io/github/silverandro/rpgstats/mixin/WitherImmuneMixin": {
+        "applyUpdateEffect": "Lnet/minecraft/class_8638;method_5572(Lnet/minecraft/class_1309;I)Z",
+        "net.minecraft.entity.effect.WitherStatusEffect": "net/minecraft/class_8638"
+      },
+      "io/github/silverandro/rpgstats/mixin/compat/harvestwithease_disabled/GrantFarmingOnEasyFarmCompat": {
+        "Lcrystalspider/harvestwithease_disabled/handlers/UseBlockHandler;grantExp(Lnet/minecraft/entity/player/PlayerEntity;)V": "Lcrystalspider/harvestwithease_disabled/handlers/UseBlockHandler;grantExp(Lnet/minecraft/class_1657;)V"
+      },
+      "io/github/silverandro/rpgstats/mixin/compat/switchy/UpgradeSwitchyData": {
+        "readNbt": "Lnet/minecraft/class_1297;method_5651(Lnet/minecraft/class_2487;)V"
+      }
+    }
+  }
+}

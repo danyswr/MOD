@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "Start of a legend"
+        },
+        "description": {
+            "text": "Gain your first rpgstats level"
+        },
+        "icon": {
+            "item": "minecraft:experience_bottle"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:_any",
+                "level": 1
+            }
+        }
+    },
+    "parent": "rpgstats:root"
+}

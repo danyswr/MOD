@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "Lots of junk"
+        },
+        "description": {
+            "text": "Gain level 10 in fishing"
+        },
+        "icon": {
+            "item": "minecraft:cod"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:fishing",
+                "level": 10
+            }
+        }
+    },
+    "parent": "rpgstats:root"
+}

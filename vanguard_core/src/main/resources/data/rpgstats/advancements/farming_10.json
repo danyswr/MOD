@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "Don't waste diamonds"
+        },
+        "description": {
+            "text": "Gain level 10 in farming"
+        },
+        "icon": {
+            "item": "minecraft:iron_hoe"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:farming",
+                "level": 10
+            }
+        }
+    },
+    "parent": "rpgstats:root"
+}

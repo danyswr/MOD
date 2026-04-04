@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "Organic dedication"
+        },
+        "description": {
+            "text": "Gain level 50 in farming"
+        },
+        "icon": {
+            "item": "minecraft:shears"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:farming",
+                "level": 50
+            }
+        }
+    },
+    "parent": "rpgstats:farming_25"
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "net.vanguard.core.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RPGStatsNBTBridgeMixin",
+    "SkillsScreenUnlockMixin",
+    "ShadowStepScalingMixin",
+    "ClassGearRestrictionMixin",
+    "VanguardUIScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
