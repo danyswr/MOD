@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "Five already?"
+        },
+        "description": {
+            "text": "Earn five levels in any stat"
+        },
+        "icon": {
+            "item": "minecraft:experience_bottle"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:_any",
+                "level": 5
+            }
+        }
+    },
+    "parent": "rpgstats:levels_1"
+}

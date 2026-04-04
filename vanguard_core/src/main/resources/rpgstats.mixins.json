@@ -1,0 +1,36 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.silverandro.rpgstats.mixin",
+  "plugin": "io.github.silverandro.rpgstats.mixin.compat.MixinCompatPlugin",
+  "compatibilityLevel": "JAVA_16",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "ApplyDamageMixin",
+    "BlockBreakSpeedMixin",
+    "BonemealGrowMixin",
+    "BonemealMixin",
+    "BowAccuracyMixin",
+    "BowArrowMixin",
+    "EnchantmentMixins",
+    "FishingBobberMixin",
+    "ItemEatMixin",
+    "ItemStackHolderMixin",
+    "KillMixin",
+    "OnEnchantMixin",
+    "PoisonImmuneMixin",
+    "PotionDrinkMixin",
+    "PotionSplashMixin",
+    "ShearSheepMixin",
+    "ShieldMixin",
+    "SweetBerryHarvestMixin",
+    "TakeDamageMixin",
+    "TotemUseMixin",
+    "WitherImmuneMixin",
+    "compat.harvestwithease_disabled.GrantFarmingOnEasyFarmCompat",
+    "compat.switchy.UpgradeSwitchyData"
+  ],
+  "refmap": "rpgstats-refmap.json"
+}

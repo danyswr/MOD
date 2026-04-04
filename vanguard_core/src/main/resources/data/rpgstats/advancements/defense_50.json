@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "Sturdy Dedication"
+        },
+        "description": {
+            "text": "Gain level 50 in defense"
+        },
+        "icon": {
+            "item": "minecraft:netherite_chestplate"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:defence",
+                "level": 50
+            }
+        }
+    },
+    "parent": "rpgstats:defense_25"
+}

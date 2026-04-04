@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "The essentials"
+        },
+        "description": {
+            "text": "Reach level 10 in mining"
+        },
+        "icon": {
+            "item": "minecraft:iron_ore"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:mining",
+                "level": 10
+            }
+        }
+    },
+    "parent": "rpgstats:root"
+}

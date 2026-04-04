@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "Fight for your life"
+        },
+        "description": {
+            "text": "Gain 10 levels in melee"
+        },
+        "icon": {
+            "item": "minecraft:iron_sword"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:melee",
+                "level": 10
+            }
+        }
+    },
+    "parent": "rpgstats:root"
+}

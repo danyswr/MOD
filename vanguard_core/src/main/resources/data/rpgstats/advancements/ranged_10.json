@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "Scaredy cat"
+        },
+        "description": {
+            "text": "Gain level 10 in ranged"
+        },
+        "icon": {
+            "item": "minecraft:arrow"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:ranged",
+                "level": 10
+            }
+        }
+    },
+    "parent": "rpgstats:root"
+}

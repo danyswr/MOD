@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "Marksmanship"
+        },
+        "description": {
+            "text": "Gain level 25 in ranged"
+        },
+        "icon": {
+            "item": "minecraft:bow"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "criteria": {
+        "levelup": {
+            "trigger": "rpgstats:player_level",
+            "conditions": {
+                "stat": "rpgstats:ranged",
+                "level": 25
+            }
+        }
+    },
+    "parent": "rpgstats:ranged_10"
+}
